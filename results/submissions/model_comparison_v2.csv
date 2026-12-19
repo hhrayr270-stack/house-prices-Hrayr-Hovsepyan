@@ -1,0 +1,9 @@
+Model,Dataset,CV_RMSE
+Blend (40% Lasso + 25% Poly-2 + 35% Gradient Boosting),FULL+FULL+REDUCED,0.11111
+"Poly-2 ElasticNet (a=0.0008, l1=0.9)",FULL,0.11324
+Lasso (alpha=0.0006),FULL,0.11404
+"ElasticNet (a=0.0006, l1=0.9)",FULL,0.11408
+Ridge (alpha=10),FULL,0.11509
+"Gradient Boosting (n=700, lr=0.03)",REDUCED,0.11836
+Random Forest (feat=0.33),FULL,0.1302
+Baseline (Dummy Mean),FULL,0.39928
