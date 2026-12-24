@@ -1,7 +1,7 @@
 # House Prices — Advanced Regression Techniques
 
 **Author:** Hrayr Hovsepyan  
-**Supervisor:** Varazdat Avetisyan
+**Supervisor:** Varazdat Avetisyan 
 **Project Type:** Study Project (End-to-End Machine Learning Regression Pipeline + Web Scraping Module)
 
 [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/hhrayr270-stack/house-prices-Hrayr-Hovsepyan/blob/main/Run_All.ipynb)
