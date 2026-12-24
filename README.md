@@ -206,7 +206,7 @@ The `scraping/` folder contains **`YerevanCity_scraping.ipynb`**, which collects
 
 ## Acknowledgments
 
-- Supervised by **Varazdat Avetisyan** as part of an applied machine learning study project.
+- Supervised by **Varazdat Avetisyan** and **Varuzhan Baghdasaryan** as part of an applied machine learning study project.
 
 ## Use of AI Tools
 
